@@ -3,7 +3,7 @@ schema_version = "1.0.0"
 id = "b2u_material_master"
 version = "1.0.0"
 name = "B2U Material Master"
-tagline = "A full pipeline addon for authoring vertex data and LUT driven materials in Unity"
+tagline = "An addon to author vertex data & LUT driven materials for Unity"
 maintainer = "DNArt"
 website = "https://dnart.ca/b2u/"
 copyright = ["2026 DNArt"]
@@ -13,7 +13,7 @@ license = ["SPDX:GPL-3.0-or-later"]
 tags = ["Material", "Mesh"]
 
 [permissions]
-files = "Save and load B2U JSON palettes and export 8-bit PNG LUT textures to your Unity project"
+files = "Save/load JSON palettes, export 8-bit PNG LUT textures to Unity"
 
 [build]
 paths_exclude_pattern = [

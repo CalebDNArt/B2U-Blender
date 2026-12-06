@@ -3,7 +3,7 @@
 A full pipeline add-on for authoring vertex data and LUT-driven materials for Unity URP.
 
 > [!WARNING]
-> **Beta Release:** B2U is still in active beta, so expect occasional bugs and rough edges. Please report issues or suggest features on the [Issue Tracker](https://github.com/CalebDNArt/B2U-Blender/issues).
+> This is the initial release of the addon. Please report issues or suggest features on the [Issue Tracker](https://github.com/CalebDNArt/B2U-Blender/issues).
 
 ---
 
